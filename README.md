@@ -1,6 +1,6 @@
 # UKE Trener — Kategoria 1
 
-Nieoficjalny trener do egzaminu na świadectwo operatora urządzeń radiowych w służbie radiokomunikacyjnej amatorskiej **kategorii 1**. Aplikacja działa lokalnie, bez zależności npm: Node.js serwuje interfejs i zapisuje postęp nauki na dysku.
+Nieoficjalny trener do egzaminu UKE uprawniającego do ubiegania się o pozwolenie radiowe kategorii 1 w służbie radiokomunikacyjnej amatorskiej. Aplikacja działa lokalnie, bez zależności npm: Node.js serwuje interfejs i zapisuje postęp nauki na dysku.
 
 ![Pulpit aplikacji UKE Trener](docs/screenshot_dashboard.png)
 
@@ -65,7 +65,7 @@ Kopię zapasową pobierzesz w zakładce **Kopia zapasowa** (`G`, potem `6`) albo
 
 ## Bezpieczeństwo
 
-Aplikacja jest **jednoosobowa i nie ma uwierzytelniania**. Każdy, kto dosięgnie portu, może czytać i zmieniać postęp. **Nie wystawiaj jej do publicznego internetu.** Compose wiąże port tylko z `127.0.0.1`; przy zwykłym Node serwer nasłuchuje na wszystkich interfejsach, więc uruchamiaj go wyłącznie w zaufanej sieci lokalnej.
+Aplikacja jest **jednoosobowa i nie ma uwierzytelniania**. Każdy, kto ma dostęp do serwera, może odczytać i zmienić zapisany postęp. **Nie wystawiaj jej do publicznego internetu.** Compose wiąże port tylko z `127.0.0.1`; przy zwykłym Node serwer nasłuchuje na wszystkich interfejsach, więc uruchamiaj go wyłącznie w zaufanej sieci lokalnej.
 
 ## Źródło pytań i zastrzeżenia
 
