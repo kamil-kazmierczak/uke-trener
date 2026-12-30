@@ -1,0 +1,16 @@
+services:
+  uke-egzamin:
+    build: .
+    container_name: uke-egzamin
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:3000"
+    volumes:
+      - uke-data:/data
+    environment:
+      - TZ=Europe/Warsaw
+      - DATA_DIR=/data
+      - PORT=3000
+
+volumes:
+  uke-data:

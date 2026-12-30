@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UKE Kategoria 1 — Trener egzaminacyjny</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">500 W</div>
+        <div>
+          <div class="brand-title">UKE Kategoria 1</div>
+          <div class="brand-sub">Trener egzaminacyjny</div>
+        </div>
+      </div>
+
+      <div class="streak-pill" id="sidebar-streak">
+        <span class="streak-flame">●</span>
+        <span id="sidebar-streak-text">Seria: 0 dni</span>
+      </div>
+
+      <nav class="nav" id="main-nav">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-label">Pulpit i gotowość</span>
+          <kbd>G 1</kbd>
+        </button>
+        <button class="nav-item" data-view="daily">
+          <span class="nav-label">Codzienna sesja</span>
+          <kbd>G 2</kbd>
+        </button>
+        <button class="nav-item" data-view="exam">
+          <span class="nav-label">Próbny egzamin UKE</span>
+          <kbd>G 3</kbd>
+        </button>
+        <button class="nav-item" data-view="topics">
+          <span class="nav-label">Nauka tematami</span>
+          <kbd>G 4</kbd>
+        </button>
+        <button class="nav-item" data-view="bank">
+          <span class="nav-label">Baza pytań (521)</span>
+          <kbd>G 5</kbd>
+        </button>
+        <button class="nav-item" data-view="backup">
+          <span class="nav-label">Kopia zapasowa</span>
+          <kbd>G 6</kbd>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn-ghost btn-sm" id="open-shortcuts-btn" style="width:100%;justify-content:space-between;">
+          <span>Skróty (Mac)</span>
+          <kbd>?</kbd>
+        </button>
+        <div class="source-note">
+          Oficjalna baza UKE · 521 pytań<br/>
+          Wyjaśnienia są nieoficjalne
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <main class="main-content" id="app-root">
+        <div class="loading">Ładowanie bazy pytań UKE…</div>
+      </main>
+      <footer class="shortcut-bar" id="shortcut-bar"></footer>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="shortcuts-modal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>Skróty klawiszowe (Mac)</h3>
+        <button class="btn-icon" id="close-shortcuts-btn" aria-label="Zamknij">✕</button>
+      </div>
+      <div class="shortcut-grid">
+        <div><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></div><div>Wybór odpowiedzi</div>
+        <div><kbd>Enter</kbd></div><div>Następne pytanie / zatwierdź</div>
+        <div><kbd>F</kbd></div><div>Oznacz lub odznacz jako trudne</div>
+        <div><kbd>N</kbd></div><div>Otwórz / zapisz własną notatkę</div>
+        <div><kbd>←</kbd> <kbd>→</kbd></div><div>Poprzednie / następne pytanie w egzaminie</div>
+        <div><kbd>G</kbd> potem <kbd>1</kbd>–<kbd>6</kbd></div><div>Przejście między zakładkami</div>
+        <div><kbd>?</kbd></div><div>Pokaż lub ukryj listę skrótów</div>
+        <div><kbd>Esc</kbd></div><div>Zamknij okno / pole notatki</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="image-modal">
+    <div class="modal modal-img">
+      <div class="modal-head">
+        <h3>Powiększenie rysunku z bazy UKE</h3>
+        <button class="btn-icon" id="close-image-btn" aria-label="Zamknij">✕</button>
+      </div>
+      <img id="image-modal-src" alt="Rysunek z pytania UKE" />
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
